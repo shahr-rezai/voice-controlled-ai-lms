@@ -1,0 +1,176 @@
+.student-accessibility-bar {
+
+    width:100%;
+
+    background:linear-gradient(
+        90deg,
+        #EDF8FD,
+        #BFEAF8
+    );
+
+    border-bottom:1px solid #B7DFF0;
+
+    padding:15px 0;
+
+}
+
+
+
+.accessibility-inner {
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.accessibility-title {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+
+
+.accessibility-title-icon {
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#0077B6;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:22px;
+
+}
+
+
+
+.accessibility-title strong {
+
+    display:block;
+
+    color:#03045E;
+
+}
+
+
+
+.accessibility-title small {
+
+    color:#4F6F8F;
+
+}
+
+
+
+.reader-controls {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.reader-button {
+
+    background:#0077B6;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+}
+
+
+
+.reader-button:hover {
+
+    background:#005C99;
+
+    color:white;
+
+}
+
+
+
+.reader-speed {
+
+    width:110px;
+
+}
+
+
+
+.voice-command-button {
+
+    background:#03045E;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:10px 15px;
+
+}
+
+
+
+.voice-command-button:hover {
+
+    background:#023E8A;
+
+}
+
+
+
+@media(max-width:768px){
+
+    .accessibility-inner{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+
+    .reader-controls{
+
+        justify-content:center;
+
+    }
+
+}

@@ -1,0 +1,389 @@
+/* ============================================
+LMS Modern Light Theme
+Blue & Cyan Professional Palette
+============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{
+
+/* Color Palette */
+--deep-twilight:#03045E;
+--french-blue:#023E8A;
+--bright-teal-blue:#0077B6;
+--blue-green:#0096C7;
+--turquoise-surf:#00B4D8;
+--sky-aqua:#48CAE4;
+--frosted-blue:#90E0EF;
+--frosted-blue-2:#ADE8F4;
+--light-cyan:#CAF0F8;
+
+/* UI Colors */
+--bg:#FFFFFF;
+--surface:#FFFFFF;
+--surface-soft:#F8FCFE;
+
+--text:var(--deep-twilight);
+--text-secondary:#4A5A75;
+
+--border:#D7EEF5;
+
+--radius:18px;
+--radius-sm:12px;
+
+--shadow:0 8px 24px rgba(3,4,94,.06);
+--shadow-hover:0 14px 32px rgba(0,119,182,.10);
+
+--transition:all .28s ease;
+
+--max-width:1240px;
+}
+
+/* ---------- Global ---------- */
+
+*{
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Manrope',sans-serif;
+background:#FFFFFF;
+color:var(--text);
+margin:0;
+line-height:1.65;
+}
+
+h1,h2,h3,h4,h5,h6{
+color:var(--bright-teal-blue);
+font-weight:800;
+letter-spacing:-.02em;
+}
+
+h1{font-size:2.3rem}
+h2{font-size:1.8rem}
+h3{font-size:1.35rem}
+
+a{
+color:var(--bright-teal-blue);
+text-decoration:none;
+transition:var(--transition);
+}
+
+a:hover{
+color:var(--blue-green);
+}
+
+.container{
+max-width:var(--max-width);
+}
+
+main{
+padding:48px 0;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar{
+background:#FFFFFF !important;
+border-bottom:1px solid var(--border);
+box-shadow:0 4px 18px rgba(3,4,94,.05);
+padding:14px 0;
+}
+
+.navbar-brand{
+font-weight:800;
+font-size:1.35rem;
+color:var(--deep-twilight) !important;
+}
+
+.navbar-brand i{
+color:var(--bright-teal-blue);
+}
+
+.navbar .nav-link{
+color:var(--deep-twilight) !important;
+font-weight:600;
+padding:10px 14px !important;
+border-radius:12px;
+transition:var(--transition);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active{
+color:var(--bright-teal-blue) !important;
+background:var(--light-cyan);
+}
+
+.navbar .dropdown-menu{
+border:1px solid var(--border);
+border-radius:16px;
+box-shadow:var(--shadow);
+}
+
+.navbar .dropdown-item{
+color:var(--deep-twilight);
+}
+
+.navbar .dropdown-item:hover{
+background:var(--light-cyan);
+color:var(--bright-teal-blue);
+}
+
+/* ---------- Welcome Banner ---------- */
+
+.welcome-banner{
+background:linear-gradient(
+135deg,
+#FFFFFF,
+var(--light-cyan)
+);
+border:1px solid var(--border);
+border-radius:24px;
+padding:36px;
+box-shadow:var(--shadow);
+}
+
+.welcome-banner h1{
+color:var(--bright-teal-blue);
+margin-bottom:10px;
+}
+
+.welcome-banner p{
+color:var(--text-secondary);
+font-size:1.02rem;
+}
+
+/* ---------- Cards ---------- */
+
+.card{
+background:var(--surface);
+border:1px solid var(--frosted-blue);
+border-radius:var(--radius);
+box-shadow:var(--shadow);
+transition:var(--transition);
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:var(--shadow-hover);
+border-color:var(--sky-aqua);
+}
+
+.card-header{
+background:var(--surface-soft) !important;
+border-bottom:1px solid var(--border) !important;
+color:var(--deep-twilight);
+font-weight:700;
+}
+
+.card-body{
+padding:26px;
+}
+
+/* ---------- Stat Cards ---------- */
+
+.stat-card{
+border-radius:22px;
+}
+
+.stat-icon{
+width:56px;
+height:56px;
+border-radius:16px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:1.5rem;
+background:var(--light-cyan);
+color:var(--bright-teal-blue);
+margin-bottom:18px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn{
+border-radius:14px;
+padding:12px 22px;
+font-weight:700;
+transition:var(--transition);
+border:none;
+}
+
+.btn-primary{
+background:var(--blue-green);
+color:#FFFFFF;
+}
+
+.btn-primary:hover{
+background:var(--turquoise-surf);
+color:#FFFFFF;
+transform:translateY(-2px);
+}
+
+.btn-secondary{
+background:#FFFFFF;
+color:var(--deep-twilight);
+border:1px solid var(--border);
+}
+
+.btn-secondary:hover{
+background:var(--light-cyan);
+color:var(--deep-twilight);
+}
+
+.btn-success,
+.btn-warning,
+.btn-danger,
+.btn-info{
+background:var(--blue-green);
+color:#FFFFFF;
+}
+
+.btn-success:hover,
+.btn-warning:hover,
+.btn-danger:hover,
+.btn-info:hover{
+background:var(--turquoise-surf);
+color:#FFFFFF;
+}
+
+/* ---------- Forms ---------- */
+
+.form-control,
+.form-select,
+textarea{
+border-radius:14px !important;
+border:1px solid var(--border) !important;
+padding:13px 16px !important;
+background:#FFFFFF;
+transition:var(--transition);
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus{
+border-color:var(--sky-aqua) !important;
+box-shadow:0 0 0 4px rgba(72,202,228,.18) !important;
+}
+
+.form-label{
+font-weight:700;
+color:var(--deep-twilight);
+}
+
+/* ---------- Tables ---------- */
+
+.table{
+margin:0;
+}
+
+.table thead th{
+background:var(--surface-soft);
+color:var(--deep-twilight);
+font-weight:700;
+border-bottom:1px solid var(--border);
+padding:16px;
+}
+
+.table tbody td{
+padding:18px 16px;
+border-color:#EEF8FB;
+}
+
+.table tbody tr{
+transition:var(--transition);
+}
+
+.table tbody tr:hover{
+background:var(--light-cyan);
+}
+
+/* ---------- Badges ---------- */
+
+.badge{
+border-radius:999px;
+padding:8px 14px;
+font-weight:700;
+}
+
+/* ---------- Alerts ---------- */
+
+.alert{
+border-radius:16px;
+border:1px solid var(--border);
+padding:16px 18px;
+}
+
+.alert-success{
+background:#F0FDFF;
+color:var(--bright-teal-blue);
+}
+
+.alert-danger{
+background:#FFF5F5;
+color:var(--deep-twilight);
+}
+
+/* ---------- Footer ---------- */
+
+.footer-modern{
+background:#22577a;
+border-top:1px solid var(--border);
+margin-top:64px;
+padding:36px 0;
+}
+
+.footer-modern,
+.footer-modern *{
+color:var(--deep-twilight);
+}
+
+.footer-modern .text-muted{
+color:var(--text-secondary) !important;
+}
+
+/* ---------- Progress ---------- */
+
+.progress{
+height:10px;
+border-radius:999px;
+background:#EAF8FC;
+}
+
+.progress-bar{
+background:var(--sky-aqua);
+border-radius:999px;
+}
+
+/* ---------- Hover Glow ---------- */
+
+.glow:hover{
+box-shadow:0 0 0 1px rgba(72,202,228,.25),0 18px 36px rgba(0,119,182,.10);
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:768px){
+
+.welcome-banner{
+padding:26px;
+border-radius:20px;
+}
+
+.card-body{
+padding:22px;
+}
+
+h1{
+font-size:1.9rem;
+}
+
+.navbar .nav-link{
+margin:4px 0;
+}
+
+}
